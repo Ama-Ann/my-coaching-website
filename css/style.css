@@ -88,6 +88,33 @@ a {
   gap: 16px;
 }
 
+/* "To my corner" button next to the site title (Home page only). /corner/ is password
+   protected, so visitors who click it only see the browser's sign-in box. */
+.nav-corner {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border: 1.5px solid var(--color-accent);
+  border-radius: 999px;
+  color: var(--color-accent);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.15s, color 0.15s;
+}
+
+.nav-corner-lock {
+  flex: none;
+}
+
+.nav-corner:hover,
+.nav-corner:focus-visible {
+  background: var(--color-accent);
+  color: #fff;
+}
+
 .nav-links a {
   white-space: nowrap;
 }
